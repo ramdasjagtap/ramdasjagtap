@@ -50,11 +50,15 @@ A 32-bit RISC-V microcontroller in Verilog. It started as a single-cycle CPU and
 
 </details>
 
-### What I work with
+### From idea to board
 
-**Languages** · Verilog, SystemVerilog, TL-Verilog, RISC-V assembly, C, Python\
-**Tools** · Vivado, Quartus, ModelSim, Icarus Verilog, GTKWave, Yosys\
-**Boards** · PYNQ-Z2, Basys3, DE0-Nano, DE10-Lite
+| Step | What I use |
+|---|---|
+| **Design** it | Verilog, SystemVerilog, TL-Verilog |
+| **Simulate** it | Icarus Verilog, ModelSim, and GTKWave for the waveforms |
+| **Synthesize** it | Vivado, Quartus, Yosys |
+| **Run** it | PYNQ-Z2 (Zynq-7020), Basys3 (Artix-7), DE0-Nano (Cyclone IV), DE10-Lite (MAX 10) |
+| **Program** it | C and RISC-V assembly, with Python for the scripts around it |
 
 ---
 

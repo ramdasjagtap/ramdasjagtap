@@ -50,19 +50,33 @@ A 32-bit RISC-V microcontroller in Verilog. It started as a single-cycle CPU and
 
 </details>
 
-### From idea to board
+### Toolbox
 
-| Step | What I use |
-|---|---|
-| **Design** it | Verilog, SystemVerilog, TL-Verilog |
-| **Simulate** it | Icarus Verilog, ModelSim, and GTKWave for the waveforms |
-| **Synthesize** it | Vivado, Quartus, Yosys |
-| **Run** it | PYNQ-Z2 (Zynq-7020), Basys3 (Artix-7), DE0-Nano (Cyclone IV), DE10-Lite (MAX 10) |
-| **Program** it | C and RISC-V assembly, with Python for the scripts around it |
+**HDLs & languages**<br>
+![Verilog](https://img.shields.io/badge/Verilog-1F6FEB?style=flat)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1F6FEB?style=flat)
+![TL-Verilog](https://img.shields.io/badge/TL--Verilog-1F6FEB?style=flat)
+![RISC-V Assembly](https://img.shields.io/badge/RISC--V%20Assembly-1F6FEB?style=flat&logo=riscv&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+**EDA tools**<br>
+![Vivado](https://img.shields.io/badge/Vivado-555555?style=flat)
+![Quartus](https://img.shields.io/badge/Quartus-555555?style=flat)
+![ModelSim](https://img.shields.io/badge/ModelSim-555555?style=flat)
+![Icarus Verilog](https://img.shields.io/badge/Icarus%20Verilog-555555?style=flat)
+![GTKWave](https://img.shields.io/badge/GTKWave-555555?style=flat)
+![Yosys](https://img.shields.io/badge/Yosys-555555?style=flat)
+
+**Hardware**<br>
+![PYNQ-Z2](https://img.shields.io/badge/PYNQ--Z2%20(Zynq--7020)-0E7C3A?style=flat)
+![Basys3](https://img.shields.io/badge/Basys3%20(Artix--7)-0E7C3A?style=flat)
+![DE0-Nano](https://img.shields.io/badge/DE0--Nano%20(Cyclone%20IV)-0E7C3A?style=flat)
+![DE10-Lite](https://img.shields.io/badge/DE10--Lite%20(MAX%2010)-0E7C3A?style=flat)
 
 ---
 
 <p align="center">
-  Always happy to talk RTL, RISC-V, or why the timing didn't close.<br>
+  Happy to talk about RTL, RISC-V and FPGAs.<br>
   <a href="mailto:ramdasjagtap2002@gmail.com">ramdasjagtap2002@gmail.com</a>
 </p>
